@@ -1,0 +1,14 @@
+# Initialize git repository
+git init
+
+# Add all files
+git add .
+
+# Commit with your message
+git commit -m "fix: resolve deployment errors and sync environment"
+
+# Create repository on GitHub first, then:
+git remote add origin https://github.com/YOUR_USERNAME/videogen-studio.git
+
+# Push to main branch
+git push -u origin main
